@@ -150,13 +150,13 @@ Workspace Tools      Notion · Jira · Asana · Figma · Google Sheets · PowerP
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nexus2005&bg_color=0d1117&color=fbbf24&line=ef4444&point=fafafa&area=true&hide_border=true" alt="Omkar Ahirrao Activity Graph" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nexus2005&custom_title=Omkar%20Ahirrao%27s%20Contribution%20Graph&bg_color=0d1117&color=fbbf24&line=ef4444&point=fafafa&area=true&hide_border=true" alt="Omkar Ahirrao Activity Graph" width="100%" />
 </p>
 
 <table align="center" border="0" cellpadding="6">
   <tr>
     <td width="50%">
-      <img src="https://github-readme-stats.vercel.app/api?username=Nexus2005&show_icons=true&hide_border=true&bg_color=0d1117&title_color=fafafa&icon_color=fbbf24&text_color=d4d4d8" alt="GitHub Stats" width="100%" />
+      <img src="https://github-readme-stats.vercel.app/api?username=Nexus2005&custom_title=Omkar%20Ahirrao%27s%20GitHub%20Stats&show_icons=true&hide_border=true&bg_color=0d1117&title_color=fafafa&icon_color=fbbf24&text_color=d4d4d8" alt="GitHub Stats" width="100%" />
     </td>
     <td width="50%">
       <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nexus2005&layout=compact&hide_border=true&bg_color=0d1117&title_color=fafafa&icon_color=fbbf24&text_color=d4d4d8" alt="Top Languages" width="100%" />
