@@ -1,170 +1,182 @@
-<!-- Header Grid Banner -->
+<!-- Banner -->
 <p align="center">
-  <img src="assets/grid-banner.svg" alt="OMKAR AHIRRAO // Omkar Ahirrao Grid Banner" width="100%" />
+  <img src="assets/grid-banner.svg" alt="Omkar Ahirrao — Technical Product Manager | AI & Software Product Builder" width="100%" />
 </p>
 
-<!-- Dynamic Typing Telemetry Header -->
+<!-- Dynamic Typing Subhead -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Space+Mono&weight=700&size=20&duration=3500&pause=1000&color=C6FF38&center=true&vCenter=true&width=600&lines=Distributed+Systems+Architect;Deep+Learning+R%26D+Engineer;Founding+Backend+Engineer;ISRO+Hackathon+Finalist" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=18&duration=3200&pause=1100&color=FBBF24&center=true&vCenter=true&width=760&lines=Technical+Product+Manager+%7C+AI+%26+Software+Product+Builder;Turning+ambiguous+problems+into+PRDs%2C+roadmaps+%26+shipped+products;Google+PM+Cert+%C2%B7+Six+Sigma+White+Belt+%C2%B7+Harvard+CS50AI;Founder+%26+Product+Lead+%40+Cartly+%C2%B7+2+Zenodo+Preprints" alt="Omkar Ahirrao Headline" />
 </p>
 
----
-
-## ⚡ BIO-TELEMETRY // SYSTEM SUMMARY
-
-I am a **Systems-focused Backend Engineer and Machine Learning Researcher** pursuing my B.E. in Computer Engineering at **MET Institute of Engineering** (CGPA: `8.72 / 10.0`). I specialize in co-architecting low-latency microservices, optimizing database transaction paths, and compiling lightweight deep-neural network pipelines for egocentric edge devices.
-
-- 🛠️ **Core Specialization**: High-performance backend infrastructure, Zero Trust microservice architectures, and edge inference optimization.
-- 🎯 **Recent Focus**: Transformer sequence limits, self-attention bottlenecks, and geospatial deep learning pipelines.
-- 👥 **Current Deployment**: Founding Backend Engineer at **PROTON** optimizing B2B manufacturing demand-routing systems.
-
----
-
-## 🌐 CONNECT WITH ME // SECURE LINKS
-
-<p align="left">
+<!-- Public Professional Links (No private contact data exposed) -->
+<p align="center">
+  <a href="https://omkarahirrao.tech" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-omkarahirrao.tech-EF4444?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
   <a href="https://www.linkedin.com/in/omkar-ahirrao2005/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://x.com/StudioTvworld" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
+    <img src="https://img.shields.io/badge/X-@StudioTvworld-111827?style=for-the-badge&logo=x&logoColor=white" alt="X" />
   </a>
-  <a href="https://github.com/Nexus2005" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://www.instagram.com/omkar._8eight?igsh=MTUybDMwY21oaGF3eA==" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="mailto:omkarahirrao2005@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="https://zenodo.org/records/24280857" target="_blank">
+    <img src="https://img.shields.io/badge/Research-Zenodo%20Preprints-1D4ED8?style=for-the-badge&logo=bookstack&logoColor=white" alt="Zenodo Research" />
   </a>
 </p>
 
 ---
 
-## 💼 EXPERIENCE // TIMELINE NODES
+## Executive Summary
+
+I am a **Technical Product Manager and AI & Software Product Builder** pursuing a B.E. in Computer Engineering (`CGPA: 8.74 / 10.0`, graduating June 2027). I sit at the intersection of **product strategy, structured execution, and applied AI engineering** — taking products from user interviews and PRDs through RICE prioritization, cross-functional delivery, and measurable outcomes.
+
+- **Product & Strategy:** Discovery interviews, PRDs/BRDs, user stories, acceptance criteria, MVP scoping, RICE prioritization, KPI dashboards, GTM & rollout thinking.
+- **Technical Fluency:** Hands-on across **Next.js, TypeScript, FastAPI, PostgreSQL/pgvector, Supabase, RAG/LLM workflows, and Computer Vision** — bridging business decisions with engineering constraints.
+- **Execution Proof:** **Google Project Management Professional Certificate**, **Six Sigma White Belt (C.S.S.C.)**, **HP LIFE Agile Project Management**, and **2 single-author Zenodo preprints**.
+- **Looking For:** Product Management, Associate Product Manager (APM), Technical Product Manager, Business Analysis, or AI Product internships & full-time roles (on-site / hybrid across India).
+
+> For inquiries or collaboration, please reach out via [LinkedIn](https://www.linkedin.com/in/omkar-ahirrao2005/) or the contact form on [omkarahirrao.tech](https://omkarahirrao.tech).
+
+---
+
+## Flagship Product Case Studies & Builds
+
+| Product | Role & Focus | Key Outcome / Artifact | Links |
+| :--- | :--- | :--- | :--- |
+| **KiranaSaathi AI**<br><sub>AI Merchant OS for India's Kirana Stores</sub> | Product & Strategy Lead<br><sub>RetailTech · Agentic AI · Procurement</sub> | Interviewed **15+ merchants & suppliers**; authored PRD & RICE matrix (~40% fewer manual reconciliation steps); **50 read-only AI tools**; **presented live at Paytm Noida HQ**. | [PRD](https://app.notion.com/p/KiranaSaathi-AI-Complete-Product-Requirements-Document-3e6a322115d281c5be7ce61532b7aa26?source=copy_link) · [Deck](https://drive.google.com/file/d/13KssBczpPAc2z5HPHihHB10SnGQezARR/view?usp=sharing) · [Repo](https://github.com/Nexus2005/Kiranasaathi) |
+| **Cartly**<br><sub>AI Social Commerce Platform</sub> | Founder & Product Lead<br><sub>Visual Search · Computer Vision · MVP</sub> | Defined **Discover → Identify → Verify → Purchase** journey, `<1.5s` matching target, fallback UX for trust, and creator-approval pilot proposal. | [Website](https://www.cartly.social/) · [Prototype](https://social-media-omega-two.vercel.app/) · [Paper](https://zenodo.org/records/24280857) |
+| **EnerSage AI**<br><sub>Intelligent Building Digital Twin</sub> | Project Lead (3-member team)<br><sub>IoT · Energy Intelligence · Predictive Analytics</sub> | Led milestones, copyright filing, occupancy-aware alert rules, and KPI dashboards cutting manual review effort by **~50%**. | [Live Prototype](https://enersageai.onrender.com/) |
+| **MineralIntel**<br><sub>Critical-Mineral Research Intelligence</sub> | Team Lead<br><sub>Knowledge Graphs · RAG · Data Engineering</sub> | Authored PRD & source-grounding rubric for hybrid SQL + `pgvector` retrieval achieving **~92% citation-grounded accuracy**. | [PRD](https://app.notion.com/p/MineralIntel-Complete-Product-Requirements-Document-3e6a322115d28153a0e6ebd250030ecd?source=copy_link) |
+| **AeroTwin**<br><sub>UAV → Interactive 3D Digital Twin</sub> | Product & Systems Builder<br><sub>Geospatial AI · Photogrammetry · 3D</sub> | Turns raw drone footage & telemetry into browser-viewable, measurable 3D reconstructions for non-technical inspectors. | [Repo](https://github.com/Nexus2005/Aerotwin) |
+| **VUXO**<br><sub>Temporary-Stay Marketplace</sub> | Product Scoping & Architecture<br><sub>Marketplace · UX · Transaction Safety</sub> | Scoped **8+ user roles**, booking state machines, payment recovery, server-side availability rules, and a **10-milestone MVP plan**. | [Case Study](https://omkarahirrao.tech) |
+
+<details>
+<summary><b>More Product & AI Initiatives (KAVACH · AI 3D Mapping · AgriLens · Wearable AR · AutoFlow)</b></summary>
+<br>
+
+- **KAVACH — AI Crime Intelligence:** Evidence-first investigative directory prioritizing confidence indicators, audit trails, and human-in-the-loop review.
+- **AI 3D Project Mapping & Digital Twin:** Project-isolated 3D geospatial workspaces combining terrain, buildings, and infrastructure layers.
+- **AgriLens — Sustainable Fertilizer Optimizer (SIH 2024 Semifinalist):** Actionable crop & soil decision support built as Team Leader of a 6-member team.
+- **Real-Time Wearable AR for Egocentric Vision:** First-person computer vision loop with contextual AR overlays ([Zenodo Preprint](https://zenodo.org/records/24284222)).
+- **AutoFlow:** Creator SaaS automating Instagram comment-to-DM workflows, story replies, lead capture, and link tracking.
+
+</details>
+
+---
+
+## Experience & Execution Highlights
 
 <details open>
-<summary>⚡ <b>Founding Backend Engineer // PROTON (Nexatech Innovations)</b> [2024 - PRESENT]</summary>
+<summary><b>Founder & Product Lead — Cartly</b> · <code>Aug 2023 – Present</code></summary>
 <br>
 
-* **Objective**: Architect modular backend microservices for B2B manufacturing demand-forecasting & automated payouts.
-* **Key Achievements**:
-  * Optimized PostgreSQL schema queries, reducing high-traffic marketplace endpoint latency by **40%**.
-  * Developed demand-routing algorithms utilizing K-Means clustering.
-  * Configured Flask services deployed under secure AWS VPC perimeters.
-* **Stack**: `Python`, `Flask`, `PostgreSQL`, `AWS (Lambda/EC2)`, `Docker`, `Microservices`
+- Defined 0→1 product strategy, MVP scope, and end-to-end user journeys bridging short-form video inspiration with searchable marketplace inventory.
+- Designed multimodal matching architecture (CV, OCR, visual embeddings, LLM reasoning) alongside fallback UX separating exact vs. similar matches to protect user trust.
+- Proposed creator-approval workflows, success metrics, and controlled A/B pilot design.
+
+</details>
+
+<details open>
+<summary><b>Research & Development Intern — TechMET Works Pvt. Ltd.</b> · <code>Jan 2026 – Feb 2026</code></summary>
+<br>
+
+- Coordinated timelines, deliverables, and Kanban sprint tasks across engineering and QA, converting ambiguous goals into clear specs and acceptance criteria.
+- Evaluated AI retrieval and prompt workflows across **100+ structured test scenarios**, cutting ungrounded outputs by **~35%**.
+- Presented weekly risk, accuracy, latency, and edge-case updates with corrective actions to stakeholders and leadership.
 
 </details>
 
 <details>
-<summary>🔬 <b>R&D Engineering Intern // TechMET IT Solutions</b> [JAN 2026 - FEB 2026]</summary>
+<summary><b>Software Engineering Intern — EduSkills Foundation</b> · <code>Jul 2024 – Mar 2025</code></summary>
 <br>
 
-* **Objective**: Conduct deep R&D on Large Language Model inference constraints and sequence processing training frameworks.
-* **Key Achievements**:
-  * Analyzed self-attention and Transformer bottleneck profiles (BERT, GPT variants).
-  * Co-designed industrial automation prototypes, decreasing computation cycles by **30%**.
-* **Stack**: `Transformers`, `GPT-R&D`, `BERT`, `LLM Workflows`, `Industrial Automation`
-
-</details>
-
-<details>
-<summary>🛡️ <b>Software Engineering Trainee // EduSkills Co-ops</b> [2024  -  2025]</summary>
-<br>
-
-* **Objective**: Compile and sandbox secure REST APIs and Zero Trust network boundaries.
-* **Key Achievements**:
-  * Built secure Flask/Django REST APIs equipped with JWT authorization structures and OWASP vulnerability mitigations.
-  * Implemented containerized sandbox deploys on GCP/AWS nodes.
-* **Stack**: `Django`, `Flask`, `JWT Auth`, `Zero Trust NGFW`, `Docker`, `GCP/AWS`
+- Coordinated distributed Agile/Scrum sprint planning, backlog refinement, requirement clarification, and release dependency tracking.
+- Analyzed **10,000+ user-journey records** using SQL (PostgreSQL) & Python to surface onboarding drop-offs, informing UX fixes that lifted cohort completion by **~18%**.
+- Automated recurring KPI reporting scripts (**~4 hrs/week saved**), regression-tested backend services, and authored **20+ user guides**.
 
 </details>
 
 ---
 
-## 💻 PROJECTS // GRAPHICAL TELEMETRY
+## Published Research (Single-Author Zenodo Preprints)
 
-### 🪐 PROTON Distributed Core Architecture
-> Modular backend nodes handles payments, marketplace tracking, and database triggers.
-```text
-[CLIENT_REQ] ──> [NGINX PROXY] ──> [FLASK API GATEWAY] ──> [POSTGRESQL CLUSTER]
-                                             │
-                                             └──> [AWS LAMBDA (FORECAST)]
-```
-* **Performance Metric**: Database latency optimized by **40%**.
-* **Key Stack**: `Flask` | `PostgreSQL` | `Docker` | `AWS Lambda`
-
-### 🛰️ ISRO Wildfire Geospatial Risk Emulator
-> Geospatial model mapping and simulating wildfire spread patterns using 30m resolution multispectral satellite tiles.
-```text
-[SATELLITE RASTER] ──> [GDAL PARSER] ──> [U-NET MODEL] ──> [2-4 HR EARLY WARNING]
-```
-* **Performance Metric**: **2-4 Hours Early Warning** predictive curves.
-* **Key Stack**: `PyTorch` | `GDAL` | `Rasterio` | `LSTM`
-
-### 🌾 Agri NPK Soil Curve Recommendation Engine
-> Precision curve recommendation algorithm evaluating soil-nutrient properties to prevent over-fertilization.
-* **Performance Metric**: **~18% cut** in soil over-fertilization margins.
-* **Key Stack**: `Scikit-learn` | `Pandas` | `Random Forest` | `REST API`
-
----
-
-## 🔬 SCIENTIFIC WRITING & AI R&D.
-
-| Research Classification | Objective & Description | Telemetry |
+| Title | Focus Area | DOI / Link |
 | :--- | :--- | :--- |
-| **🤖 GENERATIVE AI ARCHITECTURES** | **Hyperscale Scaling Limits**: Architectural review exploring computational bottlenecks, self-attention limits, and sequence scaling optimizations. | [Drive Link](https://drive.google.com/file/d/1p76J481yI_TvnLMUGQ0V_buMM3MeqTIt/view?usp=sharing) |
-| **🕶️ EGOCENTRIC AR SYSTEMS** | **Wearable Egocentric AR Glasses**: Systematic review analyzing low-latency edge AI inference optimizations and taxonomy of egocentric spatial coprocessors. | [Drive Link](https://drive.google.com/file/d/1k1eSxNJx-WxwnvqpehVReFwfPgBGIzfJ/view?usp=sharing) |
+| **Universal Visual Commerce Intelligence (AMEF)** | Ingesting short-form video via Adaptive Marketplace Evidence Fusion | [zenodo.org/records/24280857](https://zenodo.org/records/24280857) · [DOI](https://doi.org/10.5281/zenodo.24280857) |
+| **Real-Time AR Glasses for Egocentric Vision** | First-person visual understanding & contextual wearable AR | [zenodo.org/records/24284222](https://zenodo.org/records/24284222) · [DOI](https://doi.org/10.5281/zenodo.24284222) |
 
 ---
 
-## 🌟 NON-TECHNICAL & LEADERSHIP SKILLS
-
-I translate technical telemetry into structured sprints, lead cross-functional hackathon nodes, and map out scalable processes.
+## Product, Process & Technical Toolkit
 
 ```text
-Systems Architecting         [████████████████░░░░] 80% // Pipeline Structuring
-Technical R&D                [██████████████████░░] 90% // Deep Inquiry & Analysis
-Project Sprint Coordination [████████████████░░░░] 80% // Core Agile Scrums
-Debate & Technical Writing   [██████████████████░░] 90% // Structural Publications
+Product Management   PRDs/BRDs · Roadmaps · MVP Scoping · RICE Prioritization · User Interviews · A/B Testing · GTM
+Project & Agile      Scrum · Kanban · Sprint Planning · Stakeholder Mgmt · Risk Management · Six Sigma Foundations
+Data & Analytics     SQL (PostgreSQL) · Python (Pandas) · Excel · KPI Dashboards · Funnel & Cohort Analysis · Root-Cause
+AI & Engineering     LLM Workflows · RAG · pgvector · Computer Vision · FastAPI · Next.js · TypeScript · Supabase · Git
+Workspace Tools      Notion · Jira · Asana · Figma · Google Sheets · PowerPoint · Vercel
 ```
 
 ---
 
-## 📈 CONTRIBUTION ACTIVITY // TELEMETRY GRAPH
+## Certifications & Recognition
 
-### 📊 Weekly Node Activity Wave
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Key Certifications (20+ Verified)</b><br><br>
+      • <b>Google Project Management Professional Certificate</b> (7 Courses, 2026)<br>
+      • <b>Six Sigma White Belt Certification</b> — C.S.S.C. (2026)<br>
+      • <b>Agile Project Management</b> — HP LIFE / HP Foundation (2026)<br>
+      • <b>CS50's Introduction to AI with Python</b> — Harvard University (2026)<br>
+      • <b>Elements of AI</b> — University of Helsinki (2026)<br>
+      • <b>JavaScript Training (87.5%)</b> — IIT Bombay Spoken Tutorial (2026)<br>
+      • <b>Introduction to Risk Management</b> — NYIF / Coursera<br>
+      • <b>Prompt Engineering for ChatGPT</b> — Vanderbilt University
+    </td>
+    <td width="50%" valign="top">
+      <b>Selected Recognition & Leadership</b><br><br>
+      • <b>Paytm Build for India AI Hackathon</b> — Built & presented <i>KiranaSaathi AI</i> at Paytm Noida HQ<br>
+      • <b>Smart India Hackathon 2024</b> — National Semifinalist & Team Leader (<i>AgriLens</i>)<br>
+      • <b>ISRO Bharatiya Antariksh Hackathon</b> — National Finalist<br>
+      • <b>Microsoft .NET Cloud Skills Challenge</b> — Winner<br>
+      • <b>IET India Scholarship</b> — Finalist<br>
+      • <b>UNESCO Youth Hackathon 2025</b> — Participant<br>
+      • <b>Founder & President</b>, MET Debating Society<br>
+      • <b>Chess:</b> State level, 2nd place
+    </td>
+  </tr>
+</table>
+
+---
+
+## GitHub Activity
+
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nexus2005&bg_color=161616&color=c6ff38&line=c6ff38&point=ffffff&area=true&hide_border=true" alt="Nexus2005 Activity Graph" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nexus2005&bg_color=0d1117&color=fbbf24&line=ef4444&point=fafafa&area=true&hide_border=true" alt="Omkar Ahirrao Activity Graph" width="100%" />
 </p>
 
-### 📈 Dynamic Analytics Deck
-<table align="center" border="0" cellpadding="10">
+<table align="center" border="0" cellpadding="6">
   <tr>
     <td width="50%">
-      <img src="https://github-readme-stats.vercel.app/api?username=Nexus2005&show_icons=true&theme=tokyonight&hide_border=true&bg_color=161616&title_color=ffffff&icon_color=c6ff38&text_color=a9b1d6" alt="Nexus2005 GitHub Stats" width="100%" />
+      <img src="https://github-readme-stats.vercel.app/api?username=Nexus2005&show_icons=true&hide_border=true&bg_color=0d1117&title_color=fafafa&icon_color=fbbf24&text_color=d4d4d8" alt="GitHub Stats" width="100%" />
     </td>
     <td width="50%">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nexus2005&layout=compact&theme=tokyonight&hide_border=true&bg_color=161616&title_color=ffffff&icon_color=c6ff38&text_color=a9b1d6" alt="Nexus2005 Top Languages" width="100%" />
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nexus2005&layout=compact&hide_border=true&bg_color=0d1117&title_color=fafafa&icon_color=fbbf24&text_color=d4d4d8" alt="Top Languages" width="100%" />
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Nexus2005&theme=tokyonight&hide_border=true&background=161616&ring=c6ff38&fire=ff4b4b&currStreakNum=ffffff" alt="Nexus2005 Contribution Streak" width="100%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Nexus2005&hide_border=true&background=0d1117&ring=fbbf24&fire=ef4444&currStreakNum=fafafa&sideNums=d4d4d8&sideLabels=a1a1aa&dates=a1a1aa" alt="Contribution Streak" width="75%" />
 </p>
 
-### 🎮 Contribution Snake Emulator
 <p align="center">
-  <!-- The contribution snake animated SVG is generated daily by the GitHub Action workflow -->
-  <img src="https://raw.githubusercontent.com/Nexus2005/Nexus2005/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Grid Snake" />
+  <img src="https://raw.githubusercontent.com/Nexus2005/Nexus2005/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
 </p>
 
 ---
 
 <p align="center">
-  <samp>
-    [SYSTEM_NODE_V3] // SECURE CONNECTION STABLE // LET'S SHAPE THE FUTURE
-  </samp>
+  <sub>Explore interactive case studies, PRDs, and verified certificates at <a href="https://omkarahirrao.tech"><b>omkarahirrao.tech</b></a> · Open to Product Management &amp; AI Product Builder opportunities</sub>
 </p>
