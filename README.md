@@ -19,9 +19,6 @@
   <a href="https://x.com/StudioTvworld" target="_blank">
     <img src="https://img.shields.io/badge/X-@StudioTvworld-111827?style=for-the-badge&logo=x&logoColor=white" alt="X" />
   </a>
-  <a href="https://zenodo.org/records/24280857" target="_blank">
-    <img src="https://img.shields.io/badge/Research-Zenodo%20Preprints-1D4ED8?style=for-the-badge&logo=bookstack&logoColor=white" alt="Zenodo Research" />
-  </a>
 </p>
 
 ---
@@ -41,14 +38,14 @@ I am a **Technical Product Manager and AI & Software Product Builder** pursuing 
 
 ## Flagship Product Case Studies & Builds
 
-| Product | Role & Focus | Key Outcome / Artifact | Links |
-| :--- | :--- | :--- | :--- |
-| **KiranaSaathi AI**<br><sub>AI Merchant OS for India's Kirana Stores</sub> | Product & Strategy Lead<br><sub>RetailTech · Agentic AI · Procurement</sub> | Interviewed **15+ merchants & suppliers**; authored PRD & RICE matrix (~40% fewer manual reconciliation steps); **50 read-only AI tools**; **presented live at Paytm Noida HQ**. | [PRD](https://app.notion.com/p/KiranaSaathi-AI-Complete-Product-Requirements-Document-3e6a322115d281c5be7ce61532b7aa26?source=copy_link) · [Deck](https://drive.google.com/file/d/13KssBczpPAc2z5HPHihHB10SnGQezARR/view?usp=sharing) · [Repo](https://github.com/Nexus2005/Kiranasaathi) |
-| **Cartly**<br><sub>AI Social Commerce Platform</sub> | Founder & Product Lead<br><sub>Visual Search · Computer Vision · MVP</sub> | Defined **Discover → Identify → Verify → Purchase** journey, `<1.5s` matching target, fallback UX for trust, and creator-approval pilot proposal. | [Website](https://www.cartly.social/) · [Prototype](https://social-media-omega-two.vercel.app/) · [Paper](https://zenodo.org/records/24280857) |
-| **EnerSage AI**<br><sub>Intelligent Building Digital Twin</sub> | Project Lead (3-member team)<br><sub>IoT · Energy Intelligence · Predictive Analytics</sub> | Led milestones, copyright filing, occupancy-aware alert rules, and KPI dashboards cutting manual review effort by **~50%**. | [Live Prototype](https://enersageai.onrender.com/) |
-| **MineralIntel**<br><sub>Critical-Mineral Research Intelligence</sub> | Team Lead<br><sub>Knowledge Graphs · RAG · Data Engineering</sub> | Authored PRD & source-grounding rubric for hybrid SQL + `pgvector` retrieval achieving **~92% citation-grounded accuracy**. | [PRD](https://app.notion.com/p/MineralIntel-Complete-Product-Requirements-Document-3e6a322115d28153a0e6ebd250030ecd?source=copy_link) |
-| **AeroTwin**<br><sub>UAV → Interactive 3D Digital Twin</sub> | Product & Systems Builder<br><sub>Geospatial AI · Photogrammetry · 3D</sub> | Turns raw drone footage & telemetry into browser-viewable, measurable 3D reconstructions for non-technical inspectors. | [Repo](https://github.com/Nexus2005/Aerotwin) |
-| **VUXO**<br><sub>Temporary-Stay Marketplace</sub> | Product Scoping & Architecture<br><sub>Marketplace · UX · Transaction Safety</sub> | Scoped **8+ user roles**, booking state machines, payment recovery, server-side availability rules, and a **10-milestone MVP plan**. | [Case Study](https://omkarahirrao.tech) |
+| Product | Role & Focus | Key Outcome / Artifact |
+| :--- | :--- | :--- |
+| **KiranaSaathi AI**<br><sub>AI Merchant OS for India's Kirana Stores</sub> | Product & Strategy Lead<br><sub>RetailTech · Agentic AI · Procurement</sub> | Interviewed **15+ merchants & suppliers**; authored PRD & RICE matrix (~40% fewer manual reconciliation steps); **50 read-only AI tools**; **presented live at Paytm Noida HQ**. |
+| **Cartly**<br><sub>AI Social Commerce Platform</sub> | Founder & Product Lead<br><sub>Visual Search · Computer Vision · MVP</sub> | Defined **Discover → Identify → Verify → Purchase** journey, `<1.5s` matching target, fallback UX for trust, and creator-approval pilot proposal. |
+| **EnerSage AI**<br><sub>Intelligent Building Digital Twin</sub> | Project Lead (3-member team)<br><sub>IoT · Energy Intelligence · Predictive Analytics</sub> | Led milestones, copyright filing, occupancy-aware alert rules, and KPI dashboards cutting manual review effort by **~50%**. |
+| **MineralIntel**<br><sub>Critical-Mineral Research Intelligence</sub> | Team Lead<br><sub>Knowledge Graphs · RAG · Data Engineering</sub> | Authored PRD & source-grounding rubric for hybrid SQL + `pgvector` retrieval achieving **~92% citation-grounded accuracy**. |
+| **AeroTwin**<br><sub>UAV → Interactive 3D Digital Twin</sub> | Product & Systems Builder<br><sub>Geospatial AI · Photogrammetry · 3D</sub> | Turns raw drone footage & telemetry into browser-viewable, measurable 3D reconstructions for non-technical inspectors. |
+| **VUXO**<br><sub>Temporary-Stay Marketplace</sub> | Product Scoping & Architecture<br><sub>Marketplace · UX · Transaction Safety</sub> | Scoped **8+ user roles**, booking state machines, payment recovery, server-side availability rules, and a **10-milestone MVP plan**. |
 
 <details>
 <summary><b>More Product & AI Initiatives (KAVACH · AI 3D Mapping · AgriLens · Wearable AR · AutoFlow)</b></summary>
@@ -57,7 +54,7 @@ I am a **Technical Product Manager and AI & Software Product Builder** pursuing 
 - **KAVACH — AI Crime Intelligence:** Evidence-first investigative directory prioritizing confidence indicators, audit trails, and human-in-the-loop review.
 - **AI 3D Project Mapping & Digital Twin:** Project-isolated 3D geospatial workspaces combining terrain, buildings, and infrastructure layers.
 - **AgriLens — Sustainable Fertilizer Optimizer (SIH 2024 Semifinalist):** Actionable crop & soil decision support built as Team Leader of a 6-member team.
-- **Real-Time Wearable AR for Egocentric Vision:** First-person computer vision loop with contextual AR overlays ([Zenodo Preprint](https://zenodo.org/records/24284222)).
+- **Real-Time Wearable AR for Egocentric Vision:** First-person computer vision loop with contextual AR overlays.
 - **AutoFlow:** Creator SaaS automating Instagram comment-to-DM workflows, story replies, lead capture, and link tracking.
 
 </details>
@@ -100,10 +97,10 @@ I am a **Technical Product Manager and AI & Software Product Builder** pursuing 
 
 ## Published Research (Single-Author Zenodo Preprints)
 
-| Title | Focus Area | DOI / Link |
-| :--- | :--- | :--- |
-| **Universal Visual Commerce Intelligence (AMEF)** | Ingesting short-form video via Adaptive Marketplace Evidence Fusion | [zenodo.org/records/24280857](https://zenodo.org/records/24280857) · [DOI](https://doi.org/10.5281/zenodo.24280857) |
-| **Real-Time AR Glasses for Egocentric Vision** | First-person visual understanding & contextual wearable AR | [zenodo.org/records/24284222](https://zenodo.org/records/24284222) · [DOI](https://doi.org/10.5281/zenodo.24284222) |
+| Title | Focus Area |
+| :--- | :--- |
+| **Universal Visual Commerce Intelligence (AMEF)** | Ingesting short-form video via Adaptive Marketplace Evidence Fusion |
+| **Real-Time AR Glasses for Egocentric Vision** | First-person visual understanding & contextual wearable AR |
 
 ---
 
